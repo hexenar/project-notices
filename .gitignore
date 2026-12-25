@@ -1,0 +1,11 @@
+# cachés
+__pycache__/
+*.pyc
+.venv/
+
+# sistema y copias
+.DS_Store
+*.bak*
+
+# candado del tablero
+.notices.lock

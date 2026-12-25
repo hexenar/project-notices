@@ -1,0 +1,5 @@
+# Un renglón por proyecto: nombre | descripción
+# El nombre lleva minúsculas sin acento, números y guiones. La descripción es opcional.
+recetario | Recetas de la casa, por temporada
+huerto | Siembra, riego y cosecha
+blog | Textos publicados sobre cocina y huerto

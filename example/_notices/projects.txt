@@ -1,0 +1,5 @@
+# One line per project: name | description
+# The name has lowercase letters without accents, numbers and hyphens. The description is optional.
+cookbook | Home recipes, by season
+garden | Sowing, watering and harvest
+blog | Published posts about cooking and gardening
